@@ -84,6 +84,3 @@ Predicted Price :
 
 ---
 
-## Author
-
-Karthik S Kashyap
